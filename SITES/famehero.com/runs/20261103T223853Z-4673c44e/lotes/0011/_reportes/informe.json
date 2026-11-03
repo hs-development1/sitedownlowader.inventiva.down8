@@ -1,0 +1,107 @@
+{
+  "sitio": "https://famehero.com/new-campaign",
+  "fecha": "2026-11-03T23:23:24.062467+00:00",
+  "paginas": [
+    "https://www.famehero.com/blog/best-pr-agency-alternatives",
+    "https://www.famehero.com/blog/cheapest-ways-to-get-featured-in-news-articles",
+    "https://www.famehero.com/blog/how-to-get-featured-in-the-press-without-a-pr-agency",
+    "https://www.famehero.com/blog/pr-agency-vs-modern-alternatives",
+    "https://www.famehero.com/brand-visibility",
+    "https://www.famehero.com/build-authority",
+    "https://www.famehero.com/buy-backlinks",
+    "https://www.famehero.com/buy-news-articles",
+    "https://www.famehero.com/comparisons/pr-agency-vs-advertising-agency",
+    "https://www.famehero.com/comparisons/pr-agency-vs-marketing-agency"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 16,
+  "fotografias_descargadas": 10,
+  "bytes_fotografias": 3318261,
+  "recursos_pendientes": 45,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 3318261,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.famehero.com/blog/images/best-pr-agency-alternatives/hero.jpg",
+      "archivo": "recursos/96/9625c25216ef9e66a7c6-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/cheapest-ways-to-get-featured-in-news-articles/hero.jpg",
+      "archivo": "recursos/f9/f95e6b2f813d2369fc3a-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/how-to-get-featured-in-the-press-without-a-pr-agency/hero.jpg",
+      "archivo": "recursos/58/587f2dac61149262c5a8-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/blog/images/pr-agency-vs-modern-alternatives/hero.jpg",
+      "archivo": "recursos/9d/9d1415b4e590717d1feb-hero.jpg"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793748032322",
+      "archivo": "recursos/79/79cb77a731d973b6b830-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/logo.png?v=1793748032322",
+      "archivo": "recursos/99/99369a6e790f18bb5a5a-logo.png"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793748059319",
+      "archivo": "recursos/79/79cb77a731d973b6b830-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/logo.png?v=1793748059319",
+      "archivo": "recursos/99/99369a6e790f18bb5a5a-logo.png"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793748093618",
+      "archivo": "recursos/79/79cb77a731d973b6b830-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/logo.png?v=1793748093618",
+      "archivo": "recursos/99/99369a6e790f18bb5a5a-logo.png"
+    },
+    {
+      "url": "https://www.famehero.com/og-default.png?v=1793748128526",
+      "archivo": "recursos/79/79cb77a731d973b6b830-og-default.png"
+    },
+    {
+      "url": "https://www.famehero.com/logo.png?v=1793748128526",
+      "archivo": "recursos/99/99369a6e790f18bb5a5a-logo.png"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agency-vs-advertising-agency-which-is-better-2026/hero.svg",
+      "archivo": "recursos/72/729f9f0df89e9efff0b0-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agency-vs-marketing-agency-which-is-better-2026/hero.svg",
+      "archivo": "recursos/45/4591c2438088d81796e8-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agency-vs-seo-agency-which-is-better-2026/hero.svg",
+      "archivo": "recursos/82/8268b0b86b2b7a19c5d3-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/how-to-write-a-press-release-for-therapists-2026/hero.svg",
+      "archivo": "recursos/f5/f55b47d92f09cb86e6e3-hero.svg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://js.stripe.com/clover/stripe.js",
+    "https://js.stripe.com/v3/controller-ac39e67c5264543d9c04303242460b1c.html",
+    "https://js.stripe.com/v3/controller-with-preconnect-4360bce27eee0698f73df29cc08ff312.html",
+    "https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://us-assets.i.posthog.com/array/phc_Uy2E1nAviZdUSNi68Ay0gxh0Gp66NGJXnZsjDWs2vM1/config.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-1770K2JYLH"
+  ],
+  "errores": [],
+  "bytes": 4834259
+}
