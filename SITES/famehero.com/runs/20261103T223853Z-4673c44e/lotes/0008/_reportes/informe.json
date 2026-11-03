@@ -1,0 +1,55 @@
+{
+  "sitio": "https://famehero.com/new-campaign",
+  "fecha": "2026-11-03T23:09:57.231153+00:00",
+  "paginas": [
+    "https://www.famehero.com/alternatives/pr-agencies/real-estate-agents",
+    "https://www.famehero.com/alternatives/pr-agencies/real-estate-companies",
+    "https://www.famehero.com/alternatives/pr-agencies/recruitment-agencies",
+    "https://www.famehero.com/alternatives/pr-agencies/renewable-energy-companies",
+    "https://www.famehero.com/alternatives/pr-agencies/restaurants",
+    "https://www.famehero.com/alternatives/pr-agencies/retail-businesses",
+    "https://www.famehero.com/alternatives/pr-agencies/roofing-companies",
+    "https://www.famehero.com/alternatives/pr-agencies/saas-companies",
+    "https://www.famehero.com/alternatives/pr-agencies/shopify-stores",
+    "https://www.famehero.com/alternatives/pr-agencies/skincare-brands"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 35579,
+  "recursos_pendientes": 43,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 35579,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agencies-alternatives-for-renewable-energy-companies-2026/hero.svg",
+      "archivo": "recursos/23/235f4b8aa107716f52fe-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agencies-alternatives-for-restaurants-2026/hero.svg",
+      "archivo": "recursos/72/720e9d481508c86cda08-hero.svg"
+    },
+    {
+      "url": "https://best.famehero.com/api/articles/pr-agencies-alternatives-for-retail-businesses-2026/hero.svg",
+      "archivo": "recursos/98/98671c28a54ccc21b8c7-hero.svg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://js.stripe.com/clover/stripe.js",
+    "https://js.stripe.com/v3/controller-ac39e67c5264543d9c04303242460b1c.html",
+    "https://js.stripe.com/v3/controller-with-preconnect-4360bce27eee0698f73df29cc08ff312.html",
+    "https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://us-assets.i.posthog.com/array/phc_Uy2E1nAviZdUSNi68Ay0gxh0Gp66NGJXnZsjDWs2vM1/config.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-1770K2JYLH"
+  ],
+  "errores": [],
+  "bytes": 674781
+}
