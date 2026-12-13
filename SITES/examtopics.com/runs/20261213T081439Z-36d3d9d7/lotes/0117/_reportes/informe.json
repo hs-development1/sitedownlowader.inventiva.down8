@@ -1,0 +1,85 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T11:17:57.795585+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/crowdstrike/ccfa-200b/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfa-200b/view/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfa/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfa/view/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfh-202/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfh-202/view/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfh-202b/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfh-202b/view/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfr-201/",
+    "https://www.examtopics.com/exams/crowdstrike/ccfr-201/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 11,
+  "fotografias_descargadas": 11,
+  "bytes_fotografias": 1439705,
+  "recursos_pendientes": 73,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1439705,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/ccfh-202/image1.png",
+      "archivo": "recursos/fa/fa5538bf7a3bee556a32-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image1.png",
+      "archivo": "recursos/61/6149685ed9ec8c4f2f7e-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image2.png",
+      "archivo": "recursos/95/95464e356e9389e936b3-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image3.png",
+      "archivo": "recursos/a3/a3c02ce05f5406ec36d4-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image4.png",
+      "archivo": "recursos/f7/f7ed726bcd3e60f8f111-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image5.png",
+      "archivo": "recursos/66/663388ebdea6d40ba288-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image6.png",
+      "archivo": "recursos/3d/3d45048919499e99de95-image6.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image7.png",
+      "archivo": "recursos/95/95a4826940e6ca100d09-image7.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image8.png",
+      "archivo": "recursos/57/570d1974c612f98a0a1c-image8.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image9.png",
+      "archivo": "recursos/05/051ad5aa427c14c083d3-image9.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccfh-202b/image10.png",
+      "archivo": "recursos/a5/a55cbb8fbceb6326182d-image10.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 2219538
+}
