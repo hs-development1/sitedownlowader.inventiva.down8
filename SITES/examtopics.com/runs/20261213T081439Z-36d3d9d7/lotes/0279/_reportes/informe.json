@@ -1,0 +1,45 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T23:21:31.261770+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/itil/itilfnd-v4/view/",
+    "https://www.examtopics.com/exams/itil/itilfnd-v5/",
+    "https://www.examtopics.com/exams/itil/itilfnd-v5/view/",
+    "https://www.examtopics.com/exams/itil/itilfnd/",
+    "https://www.examtopics.com/exams/itil/itilfnd/view/",
+    "https://www.examtopics.com/exams/itil/itilsc-osa/",
+    "https://www.examtopics.com/exams/itil/itilsc-osa/view/",
+    "https://www.examtopics.com/exams/itil/itilsc-soa/",
+    "https://www.examtopics.com/exams/itil/itilsc-soa/view/",
+    "https://www.examtopics.com/exams/juniper/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 1,
+  "fotografias_descargadas": 1,
+  "bytes_fotografias": 257842,
+  "recursos_pendientes": 49,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 257842,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/02078/0000900001.png",
+      "archivo": "recursos/49/49f65d311c0236850276-0000900001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 974013
+}
