@@ -1,0 +1,129 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T09:59:54.393552+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/cisco/300-535/",
+    "https://www.examtopics.com/exams/cisco/300-535/view/",
+    "https://www.examtopics.com/exams/cisco/300-550/",
+    "https://www.examtopics.com/exams/cisco/300-550/view/",
+    "https://www.examtopics.com/exams/cisco/300-610/",
+    "https://www.examtopics.com/exams/cisco/300-610/view/",
+    "https://www.examtopics.com/exams/cisco/300-615/",
+    "https://www.examtopics.com/exams/cisco/300-615/view/",
+    "https://www.examtopics.com/exams/cisco/300-620/",
+    "https://www.examtopics.com/exams/cisco/300-620/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 22,
+  "fotografias_descargadas": 22,
+  "bytes_fotografias": 1943467,
+  "recursos_pendientes": 70,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1943467,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03402/0000200001.png",
+      "archivo": "recursos/15/15ed97eb9b5e6f7e8681-0000200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03402/0000300001.png",
+      "archivo": "recursos/a7/a7c06b44dc1e5e44b3a0-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03402/0000400001.png",
+      "archivo": "recursos/31/3192229ca753360102a1-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03402/0000700001.png",
+      "archivo": "recursos/d9/d93b2cbd4dd22d2bd1cf-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01644/0000400001.jpg",
+      "archivo": "recursos/95/951b57462fa2a84f6e13-0000400001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01644/0000500001.jpg",
+      "archivo": "recursos/8c/8ce2ca843e8a3a83c2dd-0000500001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03257/0000200001.png",
+      "archivo": "recursos/d5/d564429ea24f1fd60f5a-0000200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03257/0000300001.png",
+      "archivo": "recursos/7e/7e0736471abb9343ec14-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03257/0000500001.png",
+      "archivo": "recursos/93/933723f5a1691f16d782-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03257/0000500002.png",
+      "archivo": "recursos/58/583cd23e58b2623cab83-0000500002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000300001.png",
+      "archivo": "recursos/57/57b82a91b9e8a3ae2698-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000400001.png",
+      "archivo": "recursos/6d/6d56e3a6154286db9ba3-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000500001.png",
+      "archivo": "recursos/aa/aacb9f10f28c6cadd15d-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000600001.png",
+      "archivo": "recursos/08/08f82e7fe8832631dda1-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000800001.png",
+      "archivo": "recursos/b3/b3059b830365281069bf-0000800001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03556/0000900001.png",
+      "archivo": "recursos/0a/0a44547c6db1e9768432-0000900001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000200001.png",
+      "archivo": "recursos/16/164309fde3fb24bb90b0-0000200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000200002.png",
+      "archivo": "recursos/e5/e55efde5f28e48bb517e-0000200002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000300001.png",
+      "archivo": "recursos/e4/e475ca25abbca51004a9-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000300002.png",
+      "archivo": "recursos/27/2795f3a517cb51e3fdbc-0000300002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000700001.png",
+      "archivo": "recursos/a6/a67b26f1a8d28810d37f-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03557/0000800001.png",
+      "archivo": "recursos/48/48a5ecc71b3f16782958-0000800001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 2703663
+}
