@@ -1,0 +1,61 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T09:05:56.602103+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/avaya/7141x/view/",
+    "https://www.examtopics.com/exams/avaya/71801x/",
+    "https://www.examtopics.com/exams/avaya/71801x/view/",
+    "https://www.examtopics.com/exams/avaya/72200x/",
+    "https://www.examtopics.com/exams/avaya/72200x/view/",
+    "https://www.examtopics.com/exams/avaya/72201x/",
+    "https://www.examtopics.com/exams/avaya/72201x/view/",
+    "https://www.examtopics.com/exams/avaya/7220x/",
+    "https://www.examtopics.com/exams/avaya/7220x/view/",
+    "https://www.examtopics.com/exams/avaya/72301x/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 5,
+  "fotografias_descargadas": 5,
+  "bytes_fotografias": 418273,
+  "recursos_pendientes": 53,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 418273,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01466/0000200001.jpg",
+      "archivo": "recursos/72/7287b4a8d6f0dc4b0be2-0000200001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01466/0000400001.jpg",
+      "archivo": "recursos/04/043cdecee0f0e4759155-0000400001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01466/0000600001.jpg",
+      "archivo": "recursos/d0/d04474276baf074f63f5-0000600001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01466/0000800001.jpg",
+      "archivo": "recursos/d2/d277881c1ebcf56a7953-0000800001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01466/0000900001.jpg",
+      "archivo": "recursos/40/4022333abebe372b3423-0000900001.jpg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1159682
+}
