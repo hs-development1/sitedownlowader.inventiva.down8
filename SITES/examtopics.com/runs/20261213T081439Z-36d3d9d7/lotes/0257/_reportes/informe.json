@@ -1,0 +1,53 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T15:08:52.400092+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/ibm/c9550-512/",
+    "https://www.examtopics.com/exams/ibm/c9550-512/view/",
+    "https://www.examtopics.com/exams/ibm/p2020-795/",
+    "https://www.examtopics.com/exams/ibm/p2020-795/view/",
+    "https://www.examtopics.com/exams/ibm/p2065-035/",
+    "https://www.examtopics.com/exams/ibm/p2065-035/view/",
+    "https://www.examtopics.com/exams/ibm/p2070-072/",
+    "https://www.examtopics.com/exams/ibm/p2070-072/view/",
+    "https://www.examtopics.com/exams/ibm/p2090-095/",
+    "https://www.examtopics.com/exams/ibm/p2090-095/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 286000,
+  "recursos_pendientes": 51,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 286000,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/02049/0000300001.jpg",
+      "archivo": "recursos/43/43674f24926aabcd73c2-0000300001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/02049/0000500001.jpg",
+      "archivo": "recursos/14/14ee4d0a1b872f8d8438-0000500001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/02049/0000700001.jpg",
+      "archivo": "recursos/57/57cf2b5799159e73e55b-0000700001.jpg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1011365
+}
