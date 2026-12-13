@@ -1,0 +1,101 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T13:34:50.803217+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/hitachi/hqt-4420/",
+    "https://www.examtopics.com/exams/hitachi/hqt-4420/view/",
+    "https://www.examtopics.com/exams/hp/",
+    "https://www.examtopics.com/exams/hp/hp0-y47/",
+    "https://www.examtopics.com/exams/hp/hp0-y47/view/",
+    "https://www.examtopics.com/exams/hp/hp0-y50/",
+    "https://www.examtopics.com/exams/hp/hp0-y50/view/",
+    "https://www.examtopics.com/exams/hp/hp0-y52/",
+    "https://www.examtopics.com/exams/hp/hp0-y52/view/",
+    "https://www.examtopics.com/exams/hp/hp2-b148/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 15,
+  "fotografias_descargadas": 15,
+  "bytes_fotografias": 1073610,
+  "recursos_pendientes": 63,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 1073610,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0000200001.jpg",
+      "archivo": "recursos/80/80ef22c544c474c7fd6f-0000200001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0000300001.jpg",
+      "archivo": "recursos/91/91270da45e7412dfcd85-0000300001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0000600001.png",
+      "archivo": "recursos/a7/a7b793a96ceea98dc975-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0000700001.png",
+      "archivo": "recursos/0c/0c852d7ba751b12e56a1-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0000900001.jpg",
+      "archivo": "recursos/48/48b4b945db8d330d9455-0000900001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0001000001.jpg",
+      "archivo": "recursos/79/792588e532c71818e0cc-0001000001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01956/0001200001.jpg",
+      "archivo": "recursos/d6/d6bb6993c9177c4c5819-0001200001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01957/0000200001.jpg",
+      "archivo": "recursos/9a/9a45932386e4a9bab22c-0000200001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01957/0000300001.jpg",
+      "archivo": "recursos/0d/0d81ae34826a64cd2c6d-0000300001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000200001.jpg",
+      "archivo": "recursos/35/353b75a6a8116722ff97-0000200001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000300001.png",
+      "archivo": "recursos/f5/f55c5b58dd49acaf5664-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000400001.png",
+      "archivo": "recursos/62/62908bb1e5969b15acee-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000500001.jpg",
+      "archivo": "recursos/23/2354b1b255e31d82da2e-0000500001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000600001.png",
+      "archivo": "recursos/89/892027db9c382f873f5f-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01958/0000700001.png",
+      "archivo": "recursos/25/25ce8f36eedffa4389d2-0000700001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1824237
+}
