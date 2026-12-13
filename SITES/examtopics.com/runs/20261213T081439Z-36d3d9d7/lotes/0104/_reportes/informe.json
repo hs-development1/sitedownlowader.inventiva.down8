@@ -1,0 +1,53 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T10:56:28.688886+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/cncf/pca/",
+    "https://www.examtopics.com/exams/cncf/pca/view/",
+    "https://www.examtopics.com/exams/cohesity/",
+    "https://www.examtopics.com/exams/cohesity/coh150/",
+    "https://www.examtopics.com/exams/cohesity/coh150/view/",
+    "https://www.examtopics.com/exams/cohesity/coh350/",
+    "https://www.examtopics.com/exams/cohesity/coh350/view/",
+    "https://www.examtopics.com/exams/cohesity/coh500/",
+    "https://www.examtopics.com/exams/cohesity/coh500/view/",
+    "https://www.examtopics.com/exams/comptia/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 3,
+  "fotografias_descargadas": 3,
+  "bytes_fotografias": 412510,
+  "recursos_pendientes": 51,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 412510,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/pca/image1.png",
+      "archivo": "recursos/ec/ec2157a9b92c9acce5cf-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/pca/image2.png",
+      "archivo": "recursos/9c/9cfa5d7d2b822c5c9333-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/coh500/image1.png",
+      "archivo": "recursos/45/45c0a5dcc97913f08c1e-image1.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 1058494
+}
